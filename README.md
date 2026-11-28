@@ -36,8 +36,10 @@ tensorboard --logdir runs/
 After training you can generate samples and see the denoising progression by running:
 
 ```bash
-python -m utils.inference
+python -m utils.inference [-h] [--model-path MODEL_PATH] [--number-steps NUMBER_STEPS] [--samples SAMPLES] [--show-progression SHOW_PROGRESSION]
 ```
+
+Default uses model.pth, and generates a grid of 10 samples with 10 denoising steps.
 
 For now the only sampler available uses the euler method.
 
